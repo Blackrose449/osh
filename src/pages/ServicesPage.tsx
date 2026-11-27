@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Shield, Search, FileText, Factory, Flame, GraduationCap, Settings, AlertTriangle, Droplets, FileCheck, MessageCircle, HeartPulse, UserCheck } from 'lucide-react';
+import { Shield, Search, FileText, Factory, Flame, GraduationCap, Settings, AlertTriangle, Droplets, FileCheck, MessageCircle, HeartPulse, UserCheck, Stethoscope, Cog, Zap, ClipboardCheck, BadgeCheck } from 'lucide-react';
 import { Button } from '../components/ui/Button';
 
 const services = [
@@ -74,6 +74,36 @@ const services = [
     title: 'EHS Officer Outsourcing',
     description: 'Qualified environmental, health and safety officers placed at your site on a contract basis, managed and supported by LOTAN.',
     features: ['Site-based EHS officers', 'Short or long-term contracts', 'Inspections & reporting', 'Toolbox talks & induction', 'Compliance follow-up'],
+  },
+  {
+    icon: Stethoscope,
+    title: 'Medical Examination by DHP',
+    description: 'Workplace medical examinations carried out by a DHP, so your workers are fit for the work they do and your records are in order.',
+    features: ['Pre-employment exams', 'Periodic exams', 'Exit exams', 'Fitness-for-work reports', 'Medical records support'],
+  },
+  {
+    icon: Cog,
+    title: 'Plant and Machine Inspections',
+    description: 'Inspection of plant, machinery and lifting equipment to confirm they are safe to operate and meet statutory requirements.',
+    features: ['Machine guarding checks', 'Lifting equipment inspection', 'Pressure systems', 'Inspection reports', 'Certification support'],
+  },
+  {
+    icon: Zap,
+    title: 'Electrical Inspection',
+    description: 'Inspection and testing of electrical installations to identify faults and fire or shock hazards before they cause harm.',
+    features: ['Installation inspection', 'Earthing and bonding checks', 'Distribution board review', 'Defect reporting', 'Remedial recommendations'],
+  },
+  {
+    icon: ClipboardCheck,
+    title: 'First Aid Audit',
+    description: 'A review of your first aid provisions and emergency readiness against workplace requirements.',
+    features: ['First aid box contents', 'First aider coverage', 'Emergency procedures', 'Gap analysis', 'Recommendations report'],
+  },
+  {
+    icon: BadgeCheck,
+    title: 'ISO 45001, ISO 9001 and ISO 14001 Consultants',
+    description: 'We guide your organisation through implementing and certifying management systems for occupational health and safety, quality and the environment.',
+    features: ['ISO 45001 (OH&S)', 'ISO 9001 (Quality)', 'ISO 14001 (Environment)', 'Gap analysis & documentation', 'Internal audit & certification support'],
   },
 ];
 
