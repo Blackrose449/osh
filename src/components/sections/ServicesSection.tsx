@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Shield, Search, FileText, Factory, Flame, GraduationCap, Settings, AlertTriangle, Droplets, FileCheck, HeartPulse, UserCheck } from 'lucide-react';
+import { Shield, Search, FileText, Factory, Flame, GraduationCap, Settings, AlertTriangle, Droplets, FileCheck, HeartPulse, UserCheck, Stethoscope, Cog, Zap, ClipboardCheck, BadgeCheck } from 'lucide-react';
 
 const services = [
   {
@@ -73,6 +73,36 @@ const services = [
     title: 'EHS Officer Outsourcing',
     description: 'Qualified environmental, health and safety officers placed at your site, so you get dedicated cover without a full-time hire.',
     color: 'from-sky-500 to-sky-600',
+  },
+  {
+    icon: Stethoscope,
+    title: 'Medical Examination by DHP',
+    description: 'Workplace medical examinations carried out by a DHP, covering pre-employment, periodic and exit examinations for your workforce.',
+    color: 'from-pink-500 to-pink-600',
+  },
+  {
+    icon: Cog,
+    title: 'Plant and Machine Inspections',
+    description: 'Inspection of plant, machinery and lifting equipment to confirm they are safe to operate and meet statutory requirements.',
+    color: 'from-slate-500 to-slate-600',
+  },
+  {
+    icon: Zap,
+    title: 'Electrical Inspection',
+    description: 'Inspection and testing of electrical installations to identify faults and fire or shock hazards before they cause harm.',
+    color: 'from-amber-500 to-amber-600',
+  },
+  {
+    icon: ClipboardCheck,
+    title: 'First Aid Audit',
+    description: 'Review of your first aid boxes, trained first aiders and emergency arrangements against workplace requirements.',
+    color: 'from-lime-500 to-lime-600',
+  },
+  {
+    icon: BadgeCheck,
+    title: 'ISO 45001, ISO 9001 and ISO 14001 Consultants',
+    description: 'Consulting support to help you implement and certify occupational health and safety, quality and environmental management systems.',
+    color: 'from-fuchsia-500 to-fuchsia-600',
   },
 ];
 
